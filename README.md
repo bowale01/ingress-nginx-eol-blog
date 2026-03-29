@@ -1,7 +1,6 @@
 # ingress-nginx is Retired: What It Means and Where to Go Next
 
-**Author:** Adeleke Adebowale  
-**Published:** March 2026  
+ 
 **Tags:** Kubernetes, ingress-nginx, Gateway API, Traefik, Cilium, Envoy, DevOps, Cloud Native
 
 ---
